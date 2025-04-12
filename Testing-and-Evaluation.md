@@ -6,6 +6,12 @@
 
 Unit and Integration tests are created in the App/test. Look at the user test command in wsgi.py for example
 
+You can execute all tests as follows
+
+```bash
+$ pytest
+```
+
 ```python
 @test.command("user", help="Run User tests")
 @click.argument("type", default="all")
