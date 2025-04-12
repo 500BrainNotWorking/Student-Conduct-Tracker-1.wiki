@@ -3,6 +3,39 @@
 
 # Tests Performed
 
+
+Unit and Integration tests are created in the App/test. Look at the user test command in wsgi.py for example
+
+```python
+@test.command("user", help="Run User tests")
+@click.argument("type", default="all")
+def user_tests_command(type):
+    if type == "unit":
+        sys.exit(pytest.main(["-k", "UserUnitTests"]))
+    elif type == "int":
+        sys.exit(pytest.main(["-k", "UserIntegrationTests"]))
+    else:
+        sys.exit(pytest.main(["-k", "User"]))
+```
+
+You can then execute all user tests as follows
+
+```bash
+$ flask test user
+```
+
+You can then execute all user unit tests as follows
+
+```bash
+$ flask test user unit
+```
+
+You can then execute all user integration tests as follows
+
+```bash
+$ flask test user int
+```
+
 ## User Acceptance Tests
 * User Acceptance Test (Sign Up)
 * User Acceptance Test (Log In)
@@ -24,6 +57,19 @@
 
 
 ## Unit Tests
+
+```python
+@test.command("unit", help="Run all Unit tests")
+def all_tests_command():
+    sys.exit(pytest.main(["-k", "UnitTests"]))
+```
+
+You can then execute all unit tests as follows
+
+```bash
+$ flask test unit
+```
+
 * test_new_user()
 * test_hashed_password()
 * test_check_password()
@@ -37,6 +83,18 @@
 * test_new_karma()
 
 ## Integration Tests
+
+```python
+@test.command("int", help="Run all Integration tests")
+def all_tests_command():
+    sys.exit(pytest.main(["-k", "IntegrationTests"]))
+```
+
+You can then execute all integration tests as follows
+
+```bash
+$ flask test int
+```
 
 * test_create_user()
 * test_update_user()
@@ -89,3 +147,61 @@
 * locust_likeReview
 * locust_login
 * locust_student
+
+Performance tests are created in the App/test. Look at the user test command in wsgi.py for example
+
+```python
+@test.command("perf", help="Run performance tests")
+@click.argument("target", default="all") 
+@click.option("--users", default=100, help="Number of concurrent users to simulate.")
+@click.option("--ramp", default=10, help="Rate at which users are spawned (users per second).")
+@click.option("--duration", default="1m", help="Run time duration")
+def performance_tests_command(target, users, ramp, duration):
+    locust_file_map = {
+        "login": "App/tests/locust_login.py",
+        "home": "App/tests/locust_home.py",
+        "create_review": "App/tests/locust_createReview.py",
+        "edit_review": "App/tests/locust_editReview.py",
+        "create_comment": "App/tests/locust_createComment.py",
+        "create_reply": "App/tests/locust_createReply.py",
+        "like_review": "App/tests/locust_likeReview.py",
+        "dislike_review": "App/tests/locust_dislikeReview.py",
+        "student": "App/tests/locust_student.py",
+    }
+
+    if target == "all":
+        for name, file in locust_file_map.items():
+            print(f"Running performance test: {name}")
+            subprocess.run([
+                "locust", "-f", file, "--headless", "-u", str(users), "-r", str(ramp),
+                "--host", "https://8080-500brainnot-studentcond-0z6711a4bxh.ws-us118.gitpod.io", "--run-time", duration, #Gitpod url: https://8080-500brainnot-studentcond-0z6711a4bxh.ws-us118.gitpod.io
+                "--csv", f"perf_results/{name}"
+            ])
+    elif target in locust_file_map:
+        file = locust_file_map[target]
+        subprocess.run([
+            "locust", "-f", file, "--headless", "-u", str(users), "-r", str(ramp),
+            "--host", "http://192.168.0.102:8080", "--run-time", duration, #Gitpod url: https://8080-500brainnot-studentcond-0z6711a4bxh.ws-us118.gitpod.io
+            "--csv", f"perf_results/{target}" 
+        ])
+    else:
+        print(f"Unknown performance target: {target}")
+```
+
+You can then execute all performance tests as follows
+
+```bash
+$ flask test perf
+```
+
+You can then execute performance tests for only login as follows
+
+```bash
+$ flask test perf login
+```
+
+You can then execute performance tests for only login with custom user, ramp and duration values as follows
+
+```bash
+$ flask test perf login --users 50 --ramp 5 --duration 40s
+```
