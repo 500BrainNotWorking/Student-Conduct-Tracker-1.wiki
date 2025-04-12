@@ -49,6 +49,8 @@
 
 Format to place the diagram is like this: "![Use Case Diagram](link to the png here, place it in the repo folder so it can always be accessed)"
 
+put link in bracket below.
+![Use Case Diagram]()
 
 # Target Audience
 he major beneficiaries of this application would be the staff users, who can review student conduct and receive feedback from their colleagues.
