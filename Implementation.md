@@ -13,10 +13,12 @@ When connecting the project to a fresh empty database ensure the appropriate con
 $ flask init
 ```
 
-## For development run the serve command (what you execute):_
+_For development run the serve command (what you execute):_
 ```bash
 $ flask run
 ```
+
+
 
 # How to Run as a Staff User
 1. Clone the Github Repository.
