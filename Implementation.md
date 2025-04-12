@@ -6,6 +6,12 @@ Before running the project ensure the following:
 ```bash
 $ pip install -r requirements.txt
 ```
+## Initializing the Database
+When connecting the project to a fresh empty database ensure the appropriate configuration is set then file then run the following command.
+
+```bash
+$ flask init
+```
 
 # How to Run as a Staff User
 1. Clone the Github Repository.
