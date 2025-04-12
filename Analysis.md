@@ -5,7 +5,7 @@
 * Comments and Replies: Allow staff members to give feedback and share opinions on reviews.
 * Student Records: Allow administrative members to create, update and delete student records.
 
-#Functional Requirements
+# Functional Requirements
 * Teaching staff should be able to log in and be authenticated. 
 * Teaching staff should be able to search for students.
 * Teaching staff should be able to view Student Reviews of all students.
@@ -26,7 +26,7 @@
 * The system should assign karma points to students, based on the importance of the student review which was created by the Teaching Staff.
 * The system should update the total karma of a student when a review is liked/disliked.
 
-#Non-Functional Requirements
+# Non-Functional Requirements
 * The system should be able to load reviews within 10 seconds of a user accessing the main home page.
 * The system should be able to accommodate at least 200 users without significant performance degradation.
 * The system should store new reviews within 15 seconds of creation to ensure they can be searched for.
