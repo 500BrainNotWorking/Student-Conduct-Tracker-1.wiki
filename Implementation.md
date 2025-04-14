@@ -34,3 +34,4 @@ $ flask run
 3. Execute the application.
 5. Utilize the CLI to manage student records.
 
+[PUT CLI COMMANDS HERE]
