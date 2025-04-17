@@ -1,5 +1,5 @@
 # Demo Video Link
-* [Demo Video]() [https://youtu.be/2MSwoLqixO0]
+* [Demo Video](https://youtu.be/2MSwoLqixO0)
 
 # Tests Performed
 
