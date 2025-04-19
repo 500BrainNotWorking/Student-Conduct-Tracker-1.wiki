@@ -31,3 +31,4 @@ The Student Conduct Tracker is a desktop web-based application, which was built 
 * Flask-Admin==1.6.1
 * Flask-Login==0.6.2
 * poetry==1.7.1
+* Flask-Session
