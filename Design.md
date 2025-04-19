@@ -42,7 +42,7 @@ Examples include:
 ![Class Diagram](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/blob/main/images/classdiagram.png)
 
 # Entity Relationship Diagram
-![ERD]()
+![ERD](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/blob/main/images/Student_Conduct_Tracker_ERD.png)
 
 # Figma Prototype 
 * [Figma](https://www.figma.com/design/04sjRAJ1rv6S3q3Z2oP0Bq/Untitled?node-id=17-50&p=f&t=HvIIiY6XDiYxNcZ7-0)
