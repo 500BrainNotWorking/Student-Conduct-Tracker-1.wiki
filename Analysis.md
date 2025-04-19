@@ -42,7 +42,7 @@
 
 
 # Use Case Diagram
-![Use Case Diagram](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/blob/main/images/classdiagram.png)
+![Use Case Diagram](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/blob/main/images/UseCaseDiagramFinal.jpg)
 
 # Target Audience
 he major beneficiaries of this application would be the staff users, who can review student conduct and receive feedback from their colleagues.
