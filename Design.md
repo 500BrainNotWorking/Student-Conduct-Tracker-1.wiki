@@ -39,7 +39,7 @@ Examples include:
 
 
 # Class Diagram
-![Class Diagram]()
+![Class Diagram](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/blob/main/images/classdiagram.png)
 
 # Entity Relationship Diagram
 ![ERD]()
