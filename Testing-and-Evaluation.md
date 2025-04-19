@@ -194,7 +194,7 @@ def performance_tests_command(target, users, ramp, duration):
         print(f"Unknown performance target: {target}")
 ```
 
-You can then execute all performance tests as follows
+Ensure that the host URL matches the URL which the flask app runs on. You can then execute all performance tests as follows
 
 ```bash
 $ flask test perf
