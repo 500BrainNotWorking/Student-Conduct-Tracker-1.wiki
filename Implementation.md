@@ -59,14 +59,14 @@ $ flask remove_student uni_id
 
 
 
-# How to Run as a Staff User in Development
+# How to Run as a Staff User in Production
 1. Access the application through the deployed link url.
 2. Sign up/ Log in to be authenticated.
 3. Navigate through the system using the GUI.
 
 
 
-# How to Run as an Admin User in Development
+# How to Run as an Admin User in Production
 1. Access the application through the CLI.
 2. Utilize the CLI for commands.
 
