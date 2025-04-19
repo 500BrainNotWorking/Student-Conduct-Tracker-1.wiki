@@ -42,7 +42,7 @@
 
 
 # Use Case Diagram
-![Use Case Diagram](https://trello.com/1/cards/679d843df585ab93c8162bb1/attachments/6802ca48d7f4c64f0b6c437f/download/classdiagram.png)
+![Use Case Diagram](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/blob/main/images/classdiagram.png)
 
 # Target Audience
 he major beneficiaries of this application would be the staff users, who can review student conduct and receive feedback from their colleagues.
