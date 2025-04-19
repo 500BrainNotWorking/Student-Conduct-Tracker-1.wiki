@@ -187,7 +187,7 @@ def performance_tests_command(target, users, ramp, duration):
         file = locust_file_map[target]
         subprocess.run([
             "locust", "-f", file, "--headless", "-u", str(users), "-r", str(ramp),
-            "--host", "http://192.168.0.102:8080", "--run-time", duration, #Gitpod url: https://8080-500brainnot-studentcond-0z6711a4bxh.ws-us118.gitpod.io
+            "--host", "https://8080-500brainnot-studentcond-0z6711a4bxh.ws-us118.gitpod.io", "--run-time", duration, #Gitpod url: https://8080-500brainnot-studentcond-0z6711a4bxh.ws-us118.gitpod.io
             "--csv", f"perf_results/{target}" 
         ])
     else:
