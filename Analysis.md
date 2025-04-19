@@ -41,16 +41,8 @@
 * The system should be compatible with web browsers such as Google Chrome, FireFox or Safari.
 
 
-
-# Use Cases [MARIN PART, Use "*" to do a  list in markdown]
-
-
-[PLACE USE CASE DIAGRAM HERE WHEN FINISHED],
-
-Format to place the diagram is like this: "![Use Case Diagram](link to the png here, place it in the repo folder so it can always be accessed)"
-
-put link in bracket below.
-![Use Case Diagram]()
+# Use Case Diagram
+![Use Case Diagram](https://trello.com/1/cards/679d843df585ab93c8162bb1/attachments/6802ca48d7f4c64f0b6c437f/download/classdiagram.png)
 
 # Target Audience
 he major beneficiaries of this application would be the staff users, who can review student conduct and receive feedback from their colleagues.
