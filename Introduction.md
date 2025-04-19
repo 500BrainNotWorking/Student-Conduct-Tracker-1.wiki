@@ -14,9 +14,6 @@ The Student Conduct Tracker is a desktop web-based application, which was built 
 * greenlet==2.0.2
 * gunicorn==20.1.0
 * itsdangerous==2.1.2
-* python-dotenv==0.21.1
-* Flask-Login==0.6.2
-* Flask-Migrate==3.1.0
 * Flask-Reuploaded==1.2.0
 * psycopg2-binary==2.9.3
 * pytest==7.0.1
@@ -24,11 +21,10 @@ The Student Conduct Tracker is a desktop web-based application, which was built 
 * Flask-JWT-Extended==4.4.4
 * Flask-Migrate==3.1.0
 * Werkzeug==2.2.3
-* Flask-Mailman==1.0.0
 * requests
-* xhtml2pdf
 * locust
 * Flask-Admin==1.6.1
 * Flask-Login==0.6.2
 * poetry==1.7.1
 * Flask-Session
+
