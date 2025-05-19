@@ -5,6 +5,6 @@ For detailed information about the project, please visit any of the following ch
 * [Introduction](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/wiki/Introduction)
 * [Analysis](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/wiki/Analysis)
 * [Design](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/wiki/Design)
-* [Implementation](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/wiki/Implementation)
+* [Implementation (How to Run)](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/wiki/Implementation-(How-to-Run))
 * [Testing and Evaluation](https://github.com/500BrainNotWorking/Student-Conduct-Tracker-1/wiki/Testing-and-Evaluation)
 
